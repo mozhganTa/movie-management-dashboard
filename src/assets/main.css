@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-primary-500: #9333ea;
+  --color-primary-600: #7e22ce;
+}
+
+:root {
+  --primary: #9333ea;
+  --primary-dark: #7e22ce;
+  --primary-soft: #f3e8ff;
+  --blue: #4679c7;
+  --surface: #ffffff;
+  --surface-muted: #f8f7fb;
+  --border: #e8e5ee;
+  --text: #292331;
+  --text-muted: #756d7e;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  direction: rtl;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 12% 0%, rgba(147, 51, 234, 0.055), transparent 28%), #f5f4f7;
+  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+button {
+  touch-action: manipulation;
+}
+
+::selection {
+  color: white;
+  background: #9333ea;
+}
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #eeeaf1;
+}
+::-webkit-scrollbar-thumb {
+  background: #a855f7;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7e22ce;
+}
